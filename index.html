@@ -61,6 +61,34 @@ a{color:var(--cyan)}
 #topBtn.show{opacity:1;pointer-events:auto;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){.loader-orb,.globe,.hero h1{animation:none!important}}
 
+
+/* SATYAM DIGITAL UNIVERSE */
+:root{--electric:#4be4ff;--violet:#7b7cff}
+body{background:radial-gradient(ellipse at 50% 0%,#102b52 0%,#050b18 48%,#02050d 100%)}
+.universe{position:relative;isolation:isolate;margin:10px auto 48px;max-width:1050px;min-height:440px;padding:48px 24px 58px;overflow:hidden;border:1px solid rgba(75,228,255,.2);border-radius:26px;background:linear-gradient(135deg,rgba(7,24,48,.92),rgba(5,9,24,.78));box-shadow:inset 0 0 70px rgba(0,113,255,.08),0 24px 80px rgba(0,0,0,.3)}
+.universe:before{content:"";position:absolute;width:520px;height:520px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(18,111,255,.16),transparent 68%);z-index:-1}
+.universe-head{text-align:center;position:relative;z-index:2}.universe-head small{color:var(--electric);letter-spacing:4px;font-weight:700}.universe-head h2{font-size:clamp(25px,4vw,38px);margin:8px 0;color:#f2f8ff}.universe-head p{color:#aabbd0;margin:0}
+.orbit-stage{height:290px;max-width:650px;margin:8px auto 0;position:relative;display:grid;place-items:center;perspective:900px}
+.orbit-ring{position:absolute;width:min(74vw,430px);height:min(74vw,430px);max-height:260px;max-width:430px;border:1px solid rgba(75,228,255,.26);border-radius:50%;transform:rotateX(67deg);box-shadow:0 0 26px rgba(0,145,255,.08);animation:orbitSpin 28s linear infinite}
+.orbit-ring.r2{width:min(58vw,330px);height:min(58vw,330px);border-color:rgba(123,124,255,.25);transform:rotateX(67deg) rotateZ(48deg);animation-duration:22s;animation-direction:reverse}
+@keyframes orbitSpin{to{transform:rotateX(67deg) rotateZ(360deg)}}
+.core-world{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:900;letter-spacing:1px;color:#eafaff;background:radial-gradient(circle at 32% 25%,#55e8ff 0,#1476db 24%,#081b45 66%,#020817 100%);border:1px solid rgba(124,230,255,.8);box-shadow:0 0 24px #087bff,0 0 75px rgba(0,125,255,.5),inset -15px -15px 28px #020817;animation:corePulse 3s ease-in-out infinite;z-index:1}
+@keyframes corePulse{50%{box-shadow:0 0 35px #087bff,0 0 95px rgba(0,125,255,.62),inset -15px -15px 28px #020817;transform:scale(1.045)}}
+.world-node{position:absolute;z-index:3;min-width:106px;padding:11px 14px;border:1px solid rgba(75,228,255,.42);border-radius:13px;color:#e8f8ff;text-decoration:none;text-align:center;font-size:12px;font-weight:700;letter-spacing:.4px;background:rgba(5,20,42,.86);backdrop-filter:blur(12px);box-shadow:0 8px 25px rgba(0,0,0,.25),0 0 18px rgba(0,145,255,.12);transition:transform .25s,border-color .25s,background .25s}
+.world-node:hover,.world-node:focus-visible{transform:translateY(-5px) scale(1.06);border-color:#7cecff;background:rgba(9,52,91,.95);outline:none}
+.world-node b{display:block;color:var(--electric);font-size:17px;margin-bottom:2px}
+.world-node.n1{top:12px;left:10%}.world-node.n2{top:26px;right:9%}.world-node.n3{bottom:18px;left:8%}.world-node.n4{bottom:12px;right:8%}
+.universe-foot{text-align:center;color:#7f9ab8;font-size:11px;letter-spacing:2px;margin-top:-2px}
+.scroll-meter{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;background:linear-gradient(90deg,#168bff,#55d7ff,#a18bff);box-shadow:0 0 12px #168bff}
+.section{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.section.in-view{opacity:1;transform:translateY(0)}
+.section:target{animation:targetGlow 1s ease}
+@keyframes targetGlow{50%{filter:drop-shadow(0 0 14px rgba(75,228,255,.35))}}
+#portal-flash{position:fixed;inset:0;z-index:80;pointer-events:none;opacity:0;background:radial-gradient(circle at center,rgba(76,220,255,.5),rgba(10,90,255,.22) 30%,transparent 70%);transform:scale(.2);transition:opacity .35s,transform .55s}
+#portal-flash.active{opacity:1;transform:scale(2.4)}
+@media(max-width:560px){.universe{margin:4px 0 34px;padding:34px 12px 42px;min-height:400px;border-radius:18px}.orbit-stage{height:260px}.world-node{min-width:91px;padding:9px 8px;font-size:10px}.world-node b{font-size:15px}.world-node.n1{left:1%}.world-node.n2{right:1%}.world-node.n3{left:0}.world-node.n4{right:0}.core-world{width:96px;height:96px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){.orbit-ring,.core-world{animation:none!important}.section{opacity:1;transform:none;transition:none}}
+
 </style>
 </head>
 <body>
@@ -69,9 +97,22 @@ a{color:var(--cyan)}
 <header><div class="logo">✦ MOTIVATOR SATYAM</div><nav><a href="#home">Home</a><a href="#motivation">Motivation</a><a href="#videos">Videos</a><a href="#about">About</a></nav></header>
 <section class="hero" id="home"><div class="hero-inner"><div class="eyebrow">THINK BIG • WORK HARD • STAY HUMBLE</div><h1>Welcome to<br><span>MOTIVATOR SATYAM</span></h1><p>बदलो सोच, बदलो जिंदगी। हर दिन एक नई शुरुआत है। अपने सपनों के लिए आज से मेहनत शुरू करो।</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">YouTube Channel देखें ↗</a><div class="globe-wrap" aria-hidden="true"><div class="globe"></div></div><div class="clock" id="live-clock">00:00:00</div></div></section>
 <main>
+<div class="scroll-meter" id="scroll-meter"></div><div id="portal-flash"></div>
+<section class="universe" aria-label="Interactive digital universe">
+ <div class="universe-head"><small>ENTER THE EXPERIENCE</small><h2>SATYAM'S DIGITAL UNIVERSE</h2><p>Explore. Get inspired. Move forward.</p></div>
+ <div class="orbit-stage">
+  <div class="orbit-ring"></div><div class="orbit-ring r2"></div>
+  <div class="core-world">SATYAM<br/>VERSE</div>
+  <a class="world-node n1" href="#motivation"><b>✦ 01</b>Motivation</a>
+  <a class="world-node n2" href="#videos"><b>▶ 02</b>Videos</a>
+  <a class="world-node n3" href="#creator"><b>◈ 03</b>Creator</a>
+  <a class="world-node n4" href="#about"><b>◎ 04</b>About</a>
+ </div><div class="universe-foot">SELECT A PORTAL TO EXPLORE</div>
+</section>
+
 <section class="section" id="motivation"><h2>Daily Motivation</h2><div class="cards"><article class="card"><h3>अपने आप पर भरोसा</h3><p>दूसरों की राय से नहीं, अपने कर्म और मेहनत से अपनी पहचान बनाओ।</p></article><article class="card"><h3>लगातार आगे बढ़ो</h3><p>छोटे-छोटे कदम भी आपको बड़े लक्ष्य के करीब ले जाते हैं।</p></article><article class="card"><h3>हार मत मानो</h3><p>गलतियों से सीखो, फिर कोशिश करो और बेहतर बनते जाओ।</p></article></div></section>
 <section class="section"><h2>Quote of the Day</h2><div class="quote quote-live"><p id="daily-quote">“सपने देखने से नहीं, उन्हें पूरा करने की मेहनत से जिंदगी बदलती है।”</p></div></section>
-<section class="section"><h2>Creator Profile</h2><div class="card profile-card"><div class="avatar">MS</div><h3>MOTIVATOR SATYAM</h3><p>Motivation • Positive Thinking • Self Improvement</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">Explore YouTube ↗</a></div></section>
+<section class="section" id="creator"><h2>Creator Profile</h2><div class="card profile-card"><div class="avatar">MS</div><h3>MOTIVATOR SATYAM</h3><p>Motivation • Positive Thinking • Self Improvement</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">Explore YouTube ↗</a></div></section>
 <section class="section" id="videos"><h2>Motivational Videos</h2><div class="card"><p>Powerful motivational videos और नई प्रेरणादायक कहानियों के लिए हमारे YouTube चैनल से जुड़ें।</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">Subscribe on YouTube ↗</a></div></section>
 <section class="section"><h2>Success & Self Improvement</h2><div class="cards"><article class="card"><h3>सकारात्मक सोच</h3><p>मुश्किल समय में भी समाधान ढूँढने की आदत बनाएं।</p></article><article class="card"><h3>अनुशासन</h3><p>रोज़ थोड़ा बेहतर बनने की कोशिश करें।</p></article><article class="card"><h3>प्रेरणादायक कहानियाँ</h3><p>दूसरों के अनुभवों से सीखें और अपने लक्ष्य पर ध्यान रखें।</p></article></div></section>
 <section class="section" id="about"><h2>About Motivator Satyam</h2><p>Motivator Satyam का उद्देश्य है आपको प्रेरित करना, सकारात्मक सोच को बढ़ावा देना और अपने लक्ष्य की दिशा में आगे बढ़ने के लिए उत्साहित करना।</p></section>
@@ -90,6 +131,19 @@ a{color:var(--cyan)}
  const quote=document.getElementById('daily-quote');if(quote){const day=Math.floor(Date.now()/86400000);quote.textContent=quotes[day%quotes.length];}
  const topBtn=document.getElementById('topBtn');if(topBtn){window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>350),{passive:true});topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));}
 
+
+ // Cinematic navigation, scroll reveal and progress indicator
+ const meter=document.getElementById('scroll-meter');
+ const updateMeter=()=>{if(!meter)return;const max=document.documentElement.scrollHeight-innerHeight;meter.style.width=(max>0?scrollY/max*100:0)+'%';};
+ addEventListener('scroll',updateMeter,{passive:true});updateMeter();
+ const revealTargets=document.querySelectorAll('main .section');
+ if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in-view');observer.unobserve(entry.target);}}),{threshold:.12});
+  revealTargets.forEach(el=>observer.observe(el));
+ }else{revealTargets.forEach(el=>el.classList.add('in-view'));}
+ const flash=document.getElementById('portal-flash');
+ document.querySelectorAll('.world-node').forEach(link=>link.addEventListener('click',()=>{if(flash){flash.classList.add('active');setTimeout(()=>flash.classList.remove('active'),420);}}));
+ 
  const canvas=document.getElementById('particle-bg');
  const ctx=canvas.getContext('2d');
  if(!ctx)return;
