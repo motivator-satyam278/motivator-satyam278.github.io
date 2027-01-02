@@ -3,25 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050b18">
 <title>Motivator Satyam | बदलो सोच, बदलो जिंदगी</title>
 <meta name="description" content="Motivator Satyam - Powerful motivation, inspirational stories, positive thinking and daily motivation.">
 <style>
-:root{--gold:#d7ad55;--bg:#090909;--panel:#151515;--muted:#c4c0b7}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f8f5ed;font-family:Arial,sans-serif;line-height:1.6}
-header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #29251c}
-.logo{font-weight:800;color:var(--gold);font-size:20px}nav a{color:#eee;text-decoration:none;margin-left:18px;font-size:14px}
-.hero{padding:90px 7% 75px;text-align:center;background:radial-gradient(ellipse at top,#332713 0%,#090909 62%)}
-.eyebrow{color:var(--gold);letter-spacing:3px;font-weight:bold}.hero h1{font-size:clamp(36px,7vw,68px);line-height:1.12;margin:18px auto;max-width:850px}
-.hero p{color:var(--muted);font-size:18px}.btn{display:inline-block;margin-top:18px;padding:12px 23px;background:var(--gold);color:#111;text-decoration:none;font-weight:bold;border-radius:5px}
-main{max-width:1050px;margin:auto;padding:30px 7% 70px}.section{padding:28px 0}.section h2{color:var(--gold);font-size:27px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.card{background:var(--panel);border:1px solid #30291d;border-radius:10px;padding:20px}.card h3{margin-top:0;color:#f4d48b}.quote{font-size:22px;color:#f4d48b;text-align:center;padding:28px;background:#12100c;border-left:3px solid var(--gold);border-radius:8px}
-footer{text-align:center;border-top:1px solid #29251c;padding:25px;color:#aaa}a{color:var(--gold)}
-@media(max-width:600px){header{display:block}nav{margin-top:12px}nav a{margin:0 12px 0 0}.hero{padding-top:65px}}
+:root{--blue:#168bff;--cyan:#55d7ff;--bg:#050b18;--panel:rgba(10,23,43,.78);--muted:#b8c6d8;--line:rgba(65,156,255,.24)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#f4f8ff;font-family:Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+#particle-bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+header{position:sticky;top:0;z-index:5;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;background:rgba(4,10,22,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;color:var(--cyan);font-size:20px;letter-spacing:.5px;text-shadow:0 0 18px rgba(50,170,255,.45)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#e7f1ff;text-decoration:none;font-size:14px;transition:color .2s,text-shadow .2s}
+nav a:hover{color:var(--cyan);text-shadow:0 0 12px var(--blue)}
+.hero{position:relative;padding:105px 7% 90px;text-align:center;background:radial-gradient(ellipse at 50% 20%,rgba(0,112,255,.20),transparent 62%)}
+.eyebrow{color:var(--cyan);letter-spacing:3px;font-weight:bold;font-size:13px}
+.hero h1{font-size:clamp(36px,7vw,68px);line-height:1.12;margin:18px auto;max-width:850px;text-shadow:0 0 35px rgba(0,130,255,.18)}
+.hero h1 span{color:var(--cyan)!important}
+.hero p{color:var(--muted);font-size:18px;max-width:680px;margin:0 auto}
+.btn{display:inline-block;margin-top:20px;padding:12px 24px;background:linear-gradient(110deg,#0878ee,#22c6ff);color:#fff;text-decoration:none;font-weight:bold;border:1px solid rgba(130,220,255,.6);border-radius:8px;box-shadow:0 0 22px rgba(0,130,255,.28);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 30px rgba(0,160,255,.55)}
+main{max-width:1050px;margin:auto;padding:30px 7% 70px}
+.section{padding:28px 0;scroll-margin-top:90px}
+.section h2{color:var(--cyan);font-size:27px;text-shadow:0 0 18px rgba(0,145,255,.25)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:linear-gradient(145deg,rgba(14,34,60,.88),rgba(7,16,32,.84));border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 12px 35px rgba(0,0,0,.18);backdrop-filter:blur(10px);transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(65,184,255,.65);box-shadow:0 12px 34px rgba(0,110,255,.15)}
+.card h3{margin-top:0;color:#8bdcff}
+.card p{color:#c4d0df}
+.quote{font-size:22px;color:#d9f4ff;text-align:center;padding:28px;background:linear-gradient(135deg,rgba(9,35,66,.9),rgba(7,17,33,.88));border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:12px;box-shadow:0 0 28px rgba(0,110,255,.10)}
+footer{text-align:center;border-top:1px solid var(--line);padding:25px;color:#9eafc4;background:rgba(3,8,18,.6)}
+a{color:var(--cyan)}
+@media(max-width:600px){header{display:block;padding:14px 5%}.logo{font-size:18px}nav{margin-top:10px;gap:14px}nav a{font-size:13px}.hero{padding:72px 6% 62px}.hero p{font-size:16px}main{padding-left:6%;padding-right:6%}.section h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
+<canvas id="particle-bg" aria-hidden="true"></canvas>
 <header><div class="logo">✦ MOTIVATOR SATYAM</div><nav><a href="#home">Home</a><a href="#motivation">Motivation</a><a href="#videos">Videos</a><a href="#about">About</a></nav></header>
-<section class="hero" id="home"><div class="eyebrow">THINK BIG • WORK HARD • STAY HUMBLE</div><h1>बदलो सोच,<br><span style="color:#d7ad55">बदलो जिंदगी।</span></h1><p>हर दिन एक नई शुरुआत है। अपने सपनों के लिए आज से मेहनत शुरू करो।</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">YouTube Channel देखें ↗</a></section>
+<section class="hero" id="home"><div class="eyebrow">THINK BIG • WORK HARD • STAY HUMBLE</div><h1>बदलो सोच,<br><span>बदलो जिंदगी।</span></h1><p>हर दिन एक नई शुरुआत है। अपने सपनों के लिए आज से मेहनत शुरू करो।</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">YouTube Channel देखें ↗</a></section>
 <main>
 <section class="section" id="motivation"><h2>Daily Motivation</h2><div class="cards"><article class="card"><h3>अपने आप पर भरोसा</h3><p>दूसरों की राय से नहीं, अपने कर्म और मेहनत से अपनी पहचान बनाओ।</p></article><article class="card"><h3>लगातार आगे बढ़ो</h3><p>छोटे-छोटे कदम भी आपको बड़े लक्ष्य के करीब ले जाते हैं।</p></article><article class="card"><h3>हार मत मानो</h3><p>गलतियों से सीखो, फिर कोशिश करो और बेहतर बनते जाओ।</p></article></div></section>
 <section class="section"><div class="quote">“सपने देखने से नहीं, उन्हें पूरा करने की मेहनत से जिंदगी बदलती है।”</div></section>
@@ -30,4 +51,30 @@ footer{text-align:center;border-top:1px solid #29251c;padding:25px;color:#aaa}a{
 <section class="section" id="about"><h2>About Motivator Satyam</h2><p>Motivator Satyam का उद्देश्य है आपको प्रेरित करना, सकारात्मक सोच को बढ़ावा देना और अपने लक्ष्य की दिशा में आगे बढ़ने के लिए उत्साहित करना।</p></section>
 </main>
 <footer>© 2027 Motivator Satyam • बदलो सोच, बदलो जिंदगी।</footer>
-</body></html>
+<script>
+(()=> {
+ const canvas=document.getElementById('particle-bg');
+ const ctx=canvas.getContext('2d');
+ if(!ctx)return;
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let w=0,h=0,particles=[],raf=0;
+ const makeParticles=()=>Array.from({length:Math.min(85,Math.max(35,Math.floor(w*h/16000)))},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.34,vy:(Math.random()-.5)*.34,r:Math.random()*1.8+.6}));
+ const resize=()=>{const dpr=Math.min(window.devicePixelRatio||1,2);w=window.innerWidth;h=window.innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);particles=makeParticles();draw(false)};
+ const draw=(move=true)=>{
+  ctx.clearRect(0,0,w,h);
+  for(let i=0;i<particles.length;i++){
+   const p=particles[i];
+   if(move&&!reduced){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1}
+   ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(67,174,255,.72)';ctx.fill();
+   for(let j=i+1;j<particles.length;j++){const q=particles[j],dx=p.x-q.x,dy=p.y-q.y,dist=Math.hypot(dx,dy);if(dist<125){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle='rgba(35,139,255,'+(1-dist/125)*.17+')';ctx.lineWidth=.7;ctx.stroke()}}
+  }
+  if(move&&!reduced)raf=requestAnimationFrame(()=>draw(true));
+ };
+ resize();
+ if(!reduced)raf=requestAnimationFrame(()=>draw(true));
+ window.addEventListener('resize',resize,{passive:true});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf)}else if(!reduced){cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>draw(true))}});
+})();
+</script>
+</body>
+</html>
