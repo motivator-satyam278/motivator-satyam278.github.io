@@ -37,22 +37,59 @@ footer{text-align:center;border-top:1px solid var(--line);padding:25px;color:#9e
 a{color:var(--cyan)}
 @media(max-width:600px){header{display:block;padding:14px 5%}.logo{font-size:18px}nav{margin-top:10px;gap:14px}nav a{font-size:13px}.hero{padding:72px 6% 62px}.hero p{font-size:16px}main{padding-left:6%;padding-right:6%}.section h2{font-size:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Premium additions */
+#site-loader{position:fixed;inset:0;z-index:99;display:grid;place-items:center;background:#030814;transition:opacity .55s,visibility .55s}
+#site-loader.hide{opacity:0;visibility:hidden}
+.loader-orb{width:72px;height:72px;border:2px solid rgba(85,215,255,.2);border-top-color:#55d7ff;border-right-color:#168bff;border-radius:50%;animation:spin 1s linear infinite;box-shadow:0 0 28px rgba(22,139,255,.25)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero{overflow:hidden}
+.hero-inner{position:relative;z-index:1}
+.hero h1{animation:heroIn .9s both}
+@keyframes heroIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.globe-wrap{width:132px;height:132px;margin:28px auto 0;position:relative;display:grid;place-items:center;perspective:500px}
+.globe{width:112px;height:112px;border-radius:50%;border:1px solid rgba(85,215,255,.7);background:radial-gradient(circle at 35% 30%,rgba(76,200,255,.32),rgba(0,90,190,.12) 48%,rgba(0,10,30,.9) 72%);box-shadow:inset -12px -10px 24px #020918,0 0 30px rgba(0,145,255,.25);position:relative;overflow:hidden;animation:globeFloat 4s ease-in-out infinite}
+.globe:before,.globe:after{content:"";position:absolute;inset:10px -20px;border:1px solid rgba(85,215,255,.55);border-radius:50%;transform:rotate(35deg)}
+.globe:after{inset:-20px 22px;transform:rotate(-35deg)}
+@keyframes globeFloat{50%{transform:translateY(-8px) rotateY(12deg)}}
+.clock{font-variant-numeric:tabular-nums;color:#9ee8ff;font-size:14px;letter-spacing:2px;margin-top:16px}
+.profile-card{max-width:520px;margin:12px auto 0;text-align:center}
+.avatar{width:62px;height:62px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;font-size:23px;font-weight:800;color:#fff;background:linear-gradient(135deg,#0878ee,#22c6ff);box-shadow:0 0 24px rgba(0,145,255,.35)}
+.quote-live{min-height:100px;display:grid;place-items:center}
+.quote-live p{margin:0}
+#topBtn{position:fixed;right:18px;bottom:18px;z-index:8;width:44px;height:44px;border-radius:50%;border:1px solid rgba(85,215,255,.5);background:rgba(7,25,48,.9);color:#9ee8ff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:.25s}
+#topBtn.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.loader-orb,.globe,.hero h1{animation:none!important}}
+
 </style>
 </head>
 <body>
+<div id="site-loader" aria-label="Loading"><div class="loader-orb"></div></div>
 <canvas id="particle-bg" aria-hidden="true"></canvas>
 <header><div class="logo">✦ MOTIVATOR SATYAM</div><nav><a href="#home">Home</a><a href="#motivation">Motivation</a><a href="#videos">Videos</a><a href="#about">About</a></nav></header>
-<section class="hero" id="home"><div class="eyebrow">THINK BIG • WORK HARD • STAY HUMBLE</div><h1>बदलो सोच,<br><span>बदलो जिंदगी।</span></h1><p>हर दिन एक नई शुरुआत है। अपने सपनों के लिए आज से मेहनत शुरू करो।</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">YouTube Channel देखें ↗</a></section>
+<section class="hero" id="home"><div class="hero-inner"><div class="eyebrow">THINK BIG • WORK HARD • STAY HUMBLE</div><h1>Welcome to<br><span>MOTIVATOR SATYAM</span></h1><p>बदलो सोच, बदलो जिंदगी। हर दिन एक नई शुरुआत है। अपने सपनों के लिए आज से मेहनत शुरू करो।</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">YouTube Channel देखें ↗</a><div class="globe-wrap" aria-hidden="true"><div class="globe"></div></div><div class="clock" id="live-clock">00:00:00</div></div></section>
 <main>
 <section class="section" id="motivation"><h2>Daily Motivation</h2><div class="cards"><article class="card"><h3>अपने आप पर भरोसा</h3><p>दूसरों की राय से नहीं, अपने कर्म और मेहनत से अपनी पहचान बनाओ।</p></article><article class="card"><h3>लगातार आगे बढ़ो</h3><p>छोटे-छोटे कदम भी आपको बड़े लक्ष्य के करीब ले जाते हैं।</p></article><article class="card"><h3>हार मत मानो</h3><p>गलतियों से सीखो, फिर कोशिश करो और बेहतर बनते जाओ।</p></article></div></section>
-<section class="section"><div class="quote">“सपने देखने से नहीं, उन्हें पूरा करने की मेहनत से जिंदगी बदलती है।”</div></section>
+<section class="section"><h2>Quote of the Day</h2><div class="quote quote-live"><p id="daily-quote">“सपने देखने से नहीं, उन्हें पूरा करने की मेहनत से जिंदगी बदलती है।”</p></div></section>
+<section class="section"><h2>Creator Profile</h2><div class="card profile-card"><div class="avatar">MS</div><h3>MOTIVATOR SATYAM</h3><p>Motivation • Positive Thinking • Self Improvement</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">Explore YouTube ↗</a></div></section>
 <section class="section" id="videos"><h2>Motivational Videos</h2><div class="card"><p>Powerful motivational videos और नई प्रेरणादायक कहानियों के लिए हमारे YouTube चैनल से जुड़ें।</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">Subscribe on YouTube ↗</a></div></section>
 <section class="section"><h2>Success & Self Improvement</h2><div class="cards"><article class="card"><h3>सकारात्मक सोच</h3><p>मुश्किल समय में भी समाधान ढूँढने की आदत बनाएं।</p></article><article class="card"><h3>अनुशासन</h3><p>रोज़ थोड़ा बेहतर बनने की कोशिश करें।</p></article><article class="card"><h3>प्रेरणादायक कहानियाँ</h3><p>दूसरों के अनुभवों से सीखें और अपने लक्ष्य पर ध्यान रखें।</p></article></div></section>
 <section class="section" id="about"><h2>About Motivator Satyam</h2><p>Motivator Satyam का उद्देश्य है आपको प्रेरित करना, सकारात्मक सोच को बढ़ावा देना और अपने लक्ष्य की दिशा में आगे बढ़ने के लिए उत्साहित करना।</p></section>
 </main>
 <footer>© 2027 Motivator Satyam • बदलो सोच, बदलो जिंदगी।</footer>
+<button id="topBtn" aria-label="Back to top" title="Back to top">↑</button>
 <script>
 (()=> {
+ const loader=document.getElementById('site-loader');
+ const hideLoader=()=>loader&&loader.classList.add('hide');
+ window.addEventListener('load',()=>setTimeout(hideLoader,450));
+ setTimeout(hideLoader,1800);
+ const clock=document.getElementById('live-clock');
+ const tick=()=>{if(clock)clock.textContent=new Date().toLocaleTimeString('en-IN',{hour12:true});};tick();setInterval(tick,1000);
+ const quotes=['“सपने देखने से नहीं, उन्हें पूरा करने की मेहनत से जिंदगी बदलती है।”','“हर दिन खुद का बेहतर रूप बनने का एक नया मौका है।”','“छोटी शुरुआत से भी बड़ी मंज़िल तक पहुँचा जा सकता है।”','“मेहनत जारी रखो, तुम्हारी कोशिश मायने रखती है।”'];
+ const quote=document.getElementById('daily-quote');if(quote){const day=Math.floor(Date.now()/86400000);quote.textContent=quotes[day%quotes.length];}
+ const topBtn=document.getElementById('topBtn');if(topBtn){window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>350),{passive:true});topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));}
+
  const canvas=document.getElementById('particle-bg');
  const ctx=canvas.getContext('2d');
  if(!ctx)return;
