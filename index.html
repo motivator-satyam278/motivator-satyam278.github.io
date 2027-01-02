@@ -1,234 +1,67 @@
 <!doctype html>
-<html lang="hi">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#050b18">
-<title>Motivator Satyam | बदलो सोच, बदलो जिंदगी</title>
-<meta name="description" content="Motivator Satyam - Powerful motivation, inspirational stories, positive thinking and daily motivation.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05060b">
+<title>MOTIVATOR SATYAM — Enter Your Next Level</title>
+<meta name="description" content="A creative motivation experience by Motivator Satyam. Find your focus, choose your mission and take the next step.">
 <style>
-:root{--blue:#168bff;--cyan:#55d7ff;--bg:#050b18;--panel:rgba(10,23,43,.78);--muted:#b8c6d8;--line:rgba(65,156,255,.24)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:#f4f8ff;font-family:Arial,sans-serif;line-height:1.65;overflow-x:hidden}
-#particle-bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-header{position:sticky;top:0;z-index:5;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;background:rgba(4,10,22,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.logo{font-weight:800;color:var(--cyan);font-size:20px;letter-spacing:.5px;text-shadow:0 0 18px rgba(50,170,255,.45)}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{color:#e7f1ff;text-decoration:none;font-size:14px;transition:color .2s,text-shadow .2s}
-nav a:hover{color:var(--cyan);text-shadow:0 0 12px var(--blue)}
-.hero{position:relative;padding:105px 7% 90px;text-align:center;background:radial-gradient(ellipse at 50% 20%,rgba(0,112,255,.20),transparent 62%)}
-.eyebrow{color:var(--cyan);letter-spacing:3px;font-weight:bold;font-size:13px}
-.hero h1{font-size:clamp(36px,7vw,68px);line-height:1.12;margin:18px auto;max-width:850px;text-shadow:0 0 35px rgba(0,130,255,.18)}
-.hero h1 span{color:var(--cyan)!important}
-.hero p{color:var(--muted);font-size:18px;max-width:680px;margin:0 auto}
-.btn{display:inline-block;margin-top:20px;padding:12px 24px;background:linear-gradient(110deg,#0878ee,#22c6ff);color:#fff;text-decoration:none;font-weight:bold;border:1px solid rgba(130,220,255,.6);border-radius:8px;box-shadow:0 0 22px rgba(0,130,255,.28);transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 0 30px rgba(0,160,255,.55)}
-main{max-width:1050px;margin:auto;padding:30px 7% 70px}
-.section{padding:28px 0;scroll-margin-top:90px}
-.section h2{color:var(--cyan);font-size:27px;text-shadow:0 0 18px rgba(0,145,255,.25)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:linear-gradient(145deg,rgba(14,34,60,.88),rgba(7,16,32,.84));border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 12px 35px rgba(0,0,0,.18);backdrop-filter:blur(10px);transition:transform .25s,border-color .25s,box-shadow .25s}
-.card:hover{transform:translateY(-5px);border-color:rgba(65,184,255,.65);box-shadow:0 12px 34px rgba(0,110,255,.15)}
-.card h3{margin-top:0;color:#8bdcff}
-.card p{color:#c4d0df}
-.quote{font-size:22px;color:#d9f4ff;text-align:center;padding:28px;background:linear-gradient(135deg,rgba(9,35,66,.9),rgba(7,17,33,.88));border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:12px;box-shadow:0 0 28px rgba(0,110,255,.10)}
-footer{text-align:center;border-top:1px solid var(--line);padding:25px;color:#9eafc4;background:rgba(3,8,18,.6)}
-a{color:var(--cyan)}
-@media(max-width:600px){header{display:block;padding:14px 5%}.logo{font-size:18px}nav{margin-top:10px;gap:14px}nav a{font-size:13px}.hero{padding:72px 6% 62px}.hero p{font-size:16px}main{padding-left:6%;padding-right:6%}.section h2{font-size:24px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
-
-/* Premium additions */
-#site-loader{position:fixed;inset:0;z-index:99;display:grid;place-items:center;background:#030814;transition:opacity .55s,visibility .55s}
-#site-loader.hide{opacity:0;visibility:hidden}
-.loader-orb{width:72px;height:72px;border:2px solid rgba(85,215,255,.2);border-top-color:#55d7ff;border-right-color:#168bff;border-radius:50%;animation:spin 1s linear infinite;box-shadow:0 0 28px rgba(22,139,255,.25)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.hero{overflow:hidden}
-.hero-inner{position:relative;z-index:1}
-.hero h1{animation:heroIn .9s both}
-@keyframes heroIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
-.globe-wrap{width:132px;height:132px;margin:28px auto 0;position:relative;display:grid;place-items:center;perspective:500px}
-.globe{width:112px;height:112px;border-radius:50%;border:1px solid rgba(85,215,255,.7);background:radial-gradient(circle at 35% 30%,rgba(76,200,255,.32),rgba(0,90,190,.12) 48%,rgba(0,10,30,.9) 72%);box-shadow:inset -12px -10px 24px #020918,0 0 30px rgba(0,145,255,.25);position:relative;overflow:hidden;animation:globeFloat 4s ease-in-out infinite}
-.globe:before,.globe:after{content:"";position:absolute;inset:10px -20px;border:1px solid rgba(85,215,255,.55);border-radius:50%;transform:rotate(35deg)}
-.globe:after{inset:-20px 22px;transform:rotate(-35deg)}
-@keyframes globeFloat{50%{transform:translateY(-8px) rotateY(12deg)}}
-.clock{font-variant-numeric:tabular-nums;color:#9ee8ff;font-size:14px;letter-spacing:2px;margin-top:16px}
-.profile-card{max-width:520px;margin:12px auto 0;text-align:center}
-.avatar{width:62px;height:62px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;font-size:23px;font-weight:800;color:#fff;background:linear-gradient(135deg,#0878ee,#22c6ff);box-shadow:0 0 24px rgba(0,145,255,.35)}
-.quote-live{min-height:100px;display:grid;place-items:center}
-.quote-live p{margin:0}
-#topBtn{position:fixed;right:18px;bottom:18px;z-index:8;width:44px;height:44px;border-radius:50%;border:1px solid rgba(85,215,255,.5);background:rgba(7,25,48,.9);color:#9ee8ff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:.25s}
-#topBtn.show{opacity:1;pointer-events:auto;transform:translateY(0)}
-@media(prefers-reduced-motion:reduce){.loader-orb,.globe,.hero h1{animation:none!important}}
-
-
-/* SATYAM DIGITAL UNIVERSE */
-:root{--electric:#4be4ff;--violet:#7b7cff}
-body{background:radial-gradient(ellipse at 50% 0%,#102b52 0%,#050b18 48%,#02050d 100%)}
-.universe{position:relative;isolation:isolate;margin:10px auto 48px;max-width:1050px;min-height:440px;padding:48px 24px 58px;overflow:hidden;border:1px solid rgba(75,228,255,.2);border-radius:26px;background:linear-gradient(135deg,rgba(7,24,48,.92),rgba(5,9,24,.78));box-shadow:inset 0 0 70px rgba(0,113,255,.08),0 24px 80px rgba(0,0,0,.3)}
-.universe:before{content:"";position:absolute;width:520px;height:520px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(18,111,255,.16),transparent 68%);z-index:-1}
-.universe-head{text-align:center;position:relative;z-index:2}.universe-head small{color:var(--electric);letter-spacing:4px;font-weight:700}.universe-head h2{font-size:clamp(25px,4vw,38px);margin:8px 0;color:#f2f8ff}.universe-head p{color:#aabbd0;margin:0}
-.orbit-stage{height:290px;max-width:650px;margin:8px auto 0;position:relative;display:grid;place-items:center;perspective:900px}
-.orbit-ring{position:absolute;width:min(74vw,430px);height:min(74vw,430px);max-height:260px;max-width:430px;border:1px solid rgba(75,228,255,.26);border-radius:50%;transform:rotateX(67deg);box-shadow:0 0 26px rgba(0,145,255,.08);animation:orbitSpin 28s linear infinite}
-.orbit-ring.r2{width:min(58vw,330px);height:min(58vw,330px);border-color:rgba(123,124,255,.25);transform:rotateX(67deg) rotateZ(48deg);animation-duration:22s;animation-direction:reverse}
-@keyframes orbitSpin{to{transform:rotateX(67deg) rotateZ(360deg)}}
-.core-world{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:900;letter-spacing:1px;color:#eafaff;background:radial-gradient(circle at 32% 25%,#55e8ff 0,#1476db 24%,#081b45 66%,#020817 100%);border:1px solid rgba(124,230,255,.8);box-shadow:0 0 24px #087bff,0 0 75px rgba(0,125,255,.5),inset -15px -15px 28px #020817;animation:corePulse 3s ease-in-out infinite;z-index:1}
-@keyframes corePulse{50%{box-shadow:0 0 35px #087bff,0 0 95px rgba(0,125,255,.62),inset -15px -15px 28px #020817;transform:scale(1.045)}}
-.world-node{position:absolute;z-index:3;min-width:106px;padding:11px 14px;border:1px solid rgba(75,228,255,.42);border-radius:13px;color:#e8f8ff;text-decoration:none;text-align:center;font-size:12px;font-weight:700;letter-spacing:.4px;background:rgba(5,20,42,.86);backdrop-filter:blur(12px);box-shadow:0 8px 25px rgba(0,0,0,.25),0 0 18px rgba(0,145,255,.12);transition:transform .25s,border-color .25s,background .25s}
-.world-node:hover,.world-node:focus-visible{transform:translateY(-5px) scale(1.06);border-color:#7cecff;background:rgba(9,52,91,.95);outline:none}
-.world-node b{display:block;color:var(--electric);font-size:17px;margin-bottom:2px}
-.world-node.n1{top:12px;left:10%}.world-node.n2{top:26px;right:9%}.world-node.n3{bottom:18px;left:8%}.world-node.n4{bottom:12px;right:8%}
-.universe-foot{text-align:center;color:#7f9ab8;font-size:11px;letter-spacing:2px;margin-top:-2px}
-.scroll-meter{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;background:linear-gradient(90deg,#168bff,#55d7ff,#a18bff);box-shadow:0 0 12px #168bff}
-.section{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-.section.in-view{opacity:1;transform:translateY(0)}
-.section:target{animation:targetGlow 1s ease}
-@keyframes targetGlow{50%{filter:drop-shadow(0 0 14px rgba(75,228,255,.35))}}
-#portal-flash{position:fixed;inset:0;z-index:80;pointer-events:none;opacity:0;background:radial-gradient(circle at center,rgba(76,220,255,.5),rgba(10,90,255,.22) 30%,transparent 70%);transform:scale(.2);transition:opacity .35s,transform .55s}
-#portal-flash.active{opacity:1;transform:scale(2.4)}
-@media(max-width:560px){.universe{margin:4px 0 34px;padding:34px 12px 42px;min-height:400px;border-radius:18px}.orbit-stage{height:260px}.world-node{min-width:91px;padding:9px 8px;font-size:10px}.world-node b{font-size:15px}.world-node.n1{left:1%}.world-node.n2{right:1%}.world-node.n3{left:0}.world-node.n4{right:0}.core-world{width:96px;height:96px;font-size:13px}}
-@media(prefers-reduced-motion:reduce){.orbit-ring,.core-world{animation:none!important}.section{opacity:1;transform:none;transition:none}}
-
-
-/* CINEMATIC PRO REDESIGN */
-:root{--cyan:#7cecff;--blue:#287dff;--ink:#030713}
-body{background:#030713;color:#f5f8ff}
-body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,#102b54 0,transparent 48%),radial-gradient(ellipse at 90% 55%,rgba(0,80,170,.12),transparent 38%),#030713}
-header{padding:17px max(5%,calc((100% - 1180px)/2));background:rgba(3,7,19,.72);border-bottom:1px solid rgba(124,236,255,.12)}
-.logo{font-size:16px;letter-spacing:2px}
-nav a{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#a9bbd2}
-.hero{min-height:640px;display:flex;align-items:center;justify-content:center;padding:95px 6% 40px;background:transparent}
-.hero-inner{max-width:950px}
-.eyebrow{font-size:11px;letter-spacing:5px;color:#7cecff}
-.hero h1{font-size:clamp(42px,8vw,88px);letter-spacing:-3px;line-height:.98;margin:26px auto}
-.hero h1 span{background:linear-gradient(100deg,#fff 5%,#83eaff 40%,#4b8dff 85%);-webkit-background-clip:text;background-clip:text;color:transparent!important;text-shadow:none}
-.hero p{font-size:17px;max-width:560px;color:#9aacc5}
-.btn{border-radius:3px;letter-spacing:1.2px;text-transform:uppercase;font-size:11px;padding:15px 24px;background:linear-gradient(100deg,#0878ee,#54dfff);box-shadow:0 8px 30px rgba(0,130,255,.22)}
-.globe-wrap{display:none}.clock{font-size:11px;letter-spacing:4px;color:#6b9dc5}
-.command-scene{position:relative;max-width:1180px;margin:-8px auto 70px;min-height:470px;padding:24px 5%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;overflow:hidden;border-top:1px solid rgba(124,236,255,.12);border-bottom:1px solid rgba(124,236,255,.12);background:linear-gradient(110deg,rgba(7,20,42,.82),rgba(3,7,19,.25))}
-.scene-copy{position:relative;z-index:3}.scene-kicker{font-size:10px;letter-spacing:4px;color:#7cecff}.scene-copy h2{font-size:clamp(30px,5vw,54px);line-height:1.08;letter-spacing:-1.5px;margin:14px 0}.scene-copy p{max-width:420px;color:#9cacc3;font-size:14px}.scene-index{font:11px monospace;letter-spacing:3px;color:#537da7;margin-top:28px}
-.scene-art{height:390px;display:grid;place-items:center;perspective:900px;position:relative}
-.scene-art:before{content:"";position:absolute;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle,rgba(0,137,255,.2),transparent 68%);filter:blur(8px)}
-.cube-space{width:210px;height:210px;position:relative;transform-style:preserve-3d;animation:cubeDrift 13s ease-in-out infinite;transition:transform .18s ease-out}
-.cube{position:absolute;inset:0;transform-style:preserve-3d;animation:cubeRotate 22s linear infinite}
-.cube-face{position:absolute;inset:0;border:1px solid rgba(104,224,255,.75);background:linear-gradient(135deg,rgba(30,147,255,.12),rgba(4,16,42,.42));box-shadow:inset 0 0 35px rgba(0,139,255,.12),0 0 18px rgba(0,147,255,.13);backdrop-filter:blur(2px)}
-.cube-face.front{transform:translateZ(105px)}.cube-face.back{transform:rotateY(180deg) translateZ(105px)}.cube-face.right{transform:rotateY(90deg) translateZ(105px)}.cube-face.left{transform:rotateY(-90deg) translateZ(105px)}.cube-face.top{transform:rotateX(90deg) translateZ(105px)}.cube-face.bottom{transform:rotateX(-90deg) translateZ(105px)}
-.cube-face:after{content:"MS";position:absolute;inset:0;display:grid;place-items:center;font-size:52px;font-weight:900;letter-spacing:-5px;color:rgba(160,237,255,.88);text-shadow:0 0 24px #168bff}
-@keyframes cubeRotate{to{transform:rotateX(360deg) rotateY(720deg)}}@keyframes cubeDrift{50%{translate:0 -13px}}
-.scene-orbit{position:absolute;width:330px;height:120px;border:1px solid rgba(83,211,255,.48);border-radius:50%;transform:rotate(-28deg);box-shadow:0 0 22px rgba(0,145,255,.15)}
-.scene-orbit.o2{width:370px;height:150px;transform:rotate(58deg);border-color:rgba(112,124,255,.35)}
-.scene-dot{position:absolute;width:8px;height:8px;border-radius:50%;background:#8af0ff;box-shadow:0 0 18px 5px rgba(55,182,255,.55);top:28%;right:19%}
-main{max-width:1180px;padding:20px 5% 90px}
-.section{padding:55px 0;scroll-margin-top:85px}
-.section h2{font-size:clamp(24px,4vw,34px);color:#eff8ff;letter-spacing:-.5px;text-shadow:none}
-.section h2:after{content:"";display:block;width:44px;height:2px;margin-top:13px;background:linear-gradient(90deg,#38cfff,transparent)}
-.cards{gap:14px}
-.card{position:relative;overflow:hidden;min-height:170px;border-radius:4px;padding:25px;background:linear-gradient(145deg,rgba(13,29,55,.9),rgba(5,11,25,.92));border:1px solid rgba(124,180,255,.16);box-shadow:0 18px 45px rgba(0,0,0,.2)}
-.card:before{content:"";position:absolute;top:0;left:0;width:0;height:1px;background:#7cecff;transition:width .4s}
-.card:hover:before{width:100%}.card:hover{transform:translateY(-7px);border-color:rgba(124,236,255,.5);box-shadow:0 20px 55px rgba(0,90,200,.16)}
-.card h3{color:#a4eaff;font-size:17px}.card p{color:#92a4bc;font-size:14px}
-.quote{border:1px solid rgba(124,236,255,.22);border-left:2px solid #58dfff;border-radius:3px;background:linear-gradient(110deg,rgba(8,34,65,.85),rgba(5,11,25,.9));font-size:clamp(18px,3vw,26px);padding:42px 28px}
-.profile-card{min-height:0}.avatar{border-radius:4px}
-footer{font-size:11px;letter-spacing:1.5px;background:#02050d;border-color:rgba(124,236,255,.12)}
-#topBtn{border-radius:3px;background:#0a2444;color:#9eeaff}
-.pointer-glow{position:fixed;z-index:0;pointer-events:none;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(25,130,255,.09),transparent 68%);transform:translate(-50%,-50%);display:none}
-@media(hover:hover) and (pointer:fine){.pointer-glow{display:block}}
-@media(max-width:700px){.hero{min-height:560px;padding-top:80px}.hero h1{letter-spacing:-1.5px}.command-scene{grid-template-columns:1fr;gap:0;padding:38px 6%;margin-bottom:35px}.scene-art{height:285px}.cube-space{transform:scale(.75)}.scene-orbit{transform:scale(.75) rotate(-28deg)}.scene-orbit.o2{transform:scale(.75) rotate(58deg)}.command-scene .scene-copy{text-align:center}.scene-copy p{margin:auto}.scene-index{margin-top:16px}.section{padding:38px 0}header{padding:14px 5%}}
-@media(prefers-reduced-motion:reduce){.cube,.cube-space{animation:none!important}.card,.section{transition:none!important}}
-
+:root{--bg:#05060b;--ink:#f4f3ef;--muted:#9699a8;--lime:#d7ff43;--line:rgba(255,255,255,.13);--panel:#10121a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.17;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}button{font:inherit}
+.topline{height:3px;background:linear-gradient(90deg,var(--lime),#5ce6ff,#9b78ff)}
+header{height:76px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(5,6,11,.82);backdrop-filter:blur(18px);position:sticky;top:0;z-index:20}
+.brand{font-size:13px;font-weight:900;letter-spacing:2.5px}.brand i{font-style:normal;color:var(--lime)}
+nav{display:flex;gap:28px}nav a{font-size:10px;letter-spacing:2px;color:#a9aab4;text-transform:uppercase}nav a:hover{color:var(--lime)}
+.nav-cta{border:1px solid var(--lime);padding:10px 15px;color:var(--lime);font-size:10px;letter-spacing:1.5px}
+.hero{min-height:690px;position:relative;display:flex;align-items:center;padding:80px 8%;overflow:hidden}
+.hero:before{content:"";position:absolute;width:600px;height:600px;right:-90px;top:20px;border:1px solid rgba(215,255,67,.12);border-radius:50%;box-shadow:0 0 0 55px rgba(215,255,67,.025),0 0 0 110px rgba(215,255,67,.018),inset 0 0 100px rgba(215,255,67,.04)}
+.hero:after{content:"";position:absolute;width:360px;height:360px;right:35px;top:135px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d7ff43 0,#9cb92a 4%,#39451b 18%,#11150d 43%,#05060b 70%);box-shadow:0 0 80px rgba(215,255,67,.12),inset -30px -25px 55px #000;animation:planet 8s ease-in-out infinite;z-index:0}
+@keyframes planet{50%{transform:translateY(-13px) rotate(8deg);filter:hue-rotate(12deg)}}
+.hero-content{position:relative;z-index:2;max-width:760px}.micro{font-size:10px;letter-spacing:5px;color:var(--lime);font-weight:bold}.hero h1{font-size:clamp(54px,9vw,112px);line-height:.86;letter-spacing:-7px;margin:30px 0 22px;font-weight:900}.hero h1 span{color:var(--lime);display:block}.hero p{max-width:450px;color:#a7a9b2;font-size:15px;line-height:1.9}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.primary,.secondary{padding:15px 20px;font-size:10px;letter-spacing:2px;font-weight:800;text-transform:uppercase;cursor:pointer}.primary{background:var(--lime);color:#111;border:1px solid var(--lime)}.secondary{border:1px solid #555967;background:transparent;color:#eee}.primary:hover{box-shadow:0 0 30px #d7ff4355;transform:translateY(-2px)}.secondary:hover{border-color:var(--lime);color:var(--lime)}
+.hero-meta{position:absolute;bottom:28px;left:8%;right:8%;display:flex;justify-content:space-between;color:#696d79;font:10px monospace;letter-spacing:2px;z-index:2}
+.hero-meta b{color:var(--lime);font-weight:400}
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0;color:#6f7480;font-size:10px;letter-spacing:4px}.ticker span{display:inline-block;padding-left:100%;animation:marquee 28s linear infinite}.ticker strong{color:var(--lime);font-weight:500}@keyframes marquee{to{transform:translateX(-100%)}}
+.wrap{max-width:1160px;margin:auto;padding:90px 6%}.section-label{font:10px monospace;color:var(--lime);letter-spacing:3px}.section-title{font-size:clamp(32px,5vw,58px);line-height:1.03;letter-spacing:-2px;margin:15px 0 38px}.section-title em{font-style:normal;color:var(--lime)}
+.mission-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.mission{min-height:250px;text-align:left;padding:25px;background:linear-gradient(145deg,#151923,#090b11);border:1px solid var(--line);color:white;cursor:pointer;position:relative;overflow:hidden;transition:.3s}.mission:hover,.mission.active{border-color:var(--lime);transform:translateY(-5px);background:linear-gradient(145deg,#202817,#0b0e0a)}.mission .num{font:11px monospace;color:var(--lime)}.mission h3{font-size:25px;letter-spacing:-1px;margin:45px 0 8px}.mission p{font-size:12px;color:#999eaa;line-height:1.7}.mission .arrow{position:absolute;right:22px;top:20px;font-size:22px;color:var(--lime)}
+.mission-result{margin-top:14px;padding:25px;border:1px solid rgba(215,255,67,.35);background:linear-gradient(110deg,rgba(215,255,67,.08),rgba(10,12,17,.9));display:none}.mission-result.show{display:block;animation:rise .4s both}.mission-result h3{margin:0 0 8px;color:var(--lime)}.mission-result p{margin:0;color:#c2c5ce}.mission-result small{display:block;margin-top:15px;color:#858b98;letter-spacing:2px}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.lab{background:#0b0e14;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.lab-inner{max-width:1160px;margin:auto;padding:75px 6%;display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.lab h2{font-size:clamp(32px,5vw,56px);line-height:1;letter-spacing:-2px;margin:15px 0}.lab h2 span{color:var(--lime)}.lab p{color:#9da2ae;font-size:14px;line-height:1.8}
+.timer-box{padding:30px;border:1px solid rgba(215,255,67,.28);background:radial-gradient(circle at 50% 0,rgba(215,255,67,.08),transparent 65%),#080a0f;text-align:center}.timer-label{font:10px monospace;letter-spacing:3px;color:#a6aa9a}.timer{font:clamp(60px,9vw,90px) monospace;letter-spacing:-5px;margin:8px 0;color:var(--lime);text-shadow:0 0 35px #d7ff4330}.timer-status{font-size:10px;letter-spacing:2px;color:#777d88;min-height:16px}.timer-controls{display:flex;justify-content:center;gap:8px;margin-top:18px}.timer-controls button{border:1px solid #505747;background:transparent;color:#e9eddf;padding:11px 15px;font-size:10px;letter-spacing:1.5px;cursor:pointer}.timer-controls button:first-child{background:var(--lime);color:#111;border-color:var(--lime)}
+.quote-zone{position:relative;text-align:center;padding:95px 7%;overflow:hidden}.quote-zone:before{content:"“";position:absolute;top:-120px;left:50%;transform:translateX(-50%);font:400 400px Georgia;color:rgba(215,255,67,.035)}.quote-zone blockquote{position:relative;max-width:850px;margin:22px auto;font-size:clamp(24px,4.5vw,46px);font-weight:800;line-height:1.2;letter-spacing:-1.5px}.quote-zone blockquote span{color:var(--lime)}.quote-zone small{color:#737986;font:10px monospace;letter-spacing:3px}
+.creator{display:grid;grid-template-columns:160px 1fr;gap:30px;align-items:center;padding:32px;border:1px solid var(--line);background:linear-gradient(120deg,#111721,#080a10)}.monogram{width:140px;height:140px;display:grid;place-items:center;font-size:50px;font-weight:900;color:#10130a;background:var(--lime);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}.creator h3{font-size:30px;margin:0 0 8px}.creator p{color:#9da2ae;font-size:13px}.creator a{display:inline-block;color:var(--lime);font-size:10px;letter-spacing:2px;margin-top:10px}
+footer{border-top:1px solid var(--line);padding:28px 6%;display:flex;justify-content:space-between;gap:15px;color:#686e7b;font:10px monospace;letter-spacing:1px}footer b{color:var(--lime);font-weight:500}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+#top{position:fixed;right:18px;bottom:18px;width:42px;height:42px;border:1px solid #566044;background:#10150a;color:var(--lime);font-size:20px;z-index:30;cursor:pointer;opacity:0;pointer-events:none}#top.show{opacity:1;pointer-events:auto}
+@media(max-width:760px){header{height:65px;padding:0 5%}nav{gap:12px}nav a{font-size:9px;letter-spacing:1px}.nav-cta{display:none}.hero{min-height:650px;padding:90px 7% 80px;align-items:flex-start}.hero:before{width:360px;height:360px;right:-160px;top:210px}.hero:after{width:220px;height:220px;right:-45px;top:280px;opacity:.75}.hero h1{letter-spacing:-4px;font-size:clamp(52px,14vw,85px)}.hero-meta{left:7%;right:7%;font-size:8px}.mission-grid{grid-template-columns:1fr}.mission{min-height:190px}.mission h3{margin-top:24px}.lab-inner{grid-template-columns:1fr;gap:28px;padding:65px 6%}.creator{grid-template-columns:1fr;text-align:center}.monogram{margin:auto}footer{flex-direction:column;text-align:center}.wrap{padding:70px 6%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div id="site-loader" aria-label="Loading"><div class="loader-orb"></div></div>
-<canvas id="particle-bg" aria-hidden="true"></canvas>
-<header><div class="logo">✦ MOTIVATOR SATYAM</div><nav><a href="#home">Home</a><a href="#motivation">Motivation</a><a href="#videos">Videos</a><a href="#about">About</a></nav></header>
-<section class="hero" id="home"><div class="hero-inner"><div class="eyebrow">THINK BIG • WORK HARD • STAY HUMBLE</div><h1>Welcome to<br><span>MOTIVATOR SATYAM</span></h1><p>बदलो सोच, बदलो जिंदगी। हर दिन एक नई शुरुआत है। अपने सपनों के लिए आज से मेहनत शुरू करो।</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">YouTube Channel देखें ↗</a><div class="globe-wrap" aria-hidden="true"><div class="globe"></div></div><div class="clock" id="live-clock">00:00:00</div></div></section>
-
-<section class="command-scene" aria-label="Satyam digital experience">
- <div class="scene-copy"><div class="scene-kicker">A NEW DIGITAL EXPERIENCE / 2027</div><h2>Think beyond.<br><span style="color:#73e7ff">Create your path.</span></h2><p>Welcome to a space built around ambition, creativity and the courage to keep moving forward.</p><a class="btn" href="#motivation">Explore the universe ↘</a><div class="scene-index">01 — THE MOTIVATOR SATYAM EXPERIENCE</div></div>
- <div class="scene-art" id="scene-art"><div class="scene-orbit"></div><div class="scene-orbit o2"></div><div class="scene-dot"></div><div class="cube-space" id="cube-space"><div class="cube"><div class="cube-face front"></div><div class="cube-face back"></div><div class="cube-face right"></div><div class="cube-face left"></div><div class="cube-face top"></div><div class="cube-face bottom"></div></div></div></div>
-</section>
-<main>
-<div class="scroll-meter" id="scroll-meter"></div><div id="portal-flash"></div>
-<section class="universe" aria-label="Interactive digital universe">
- <div class="universe-head"><small>ENTER THE EXPERIENCE</small><h2>SATYAM'S DIGITAL UNIVERSE</h2><p>Explore. Get inspired. Move forward.</p></div>
- <div class="orbit-stage">
-  <div class="orbit-ring"></div><div class="orbit-ring r2"></div>
-  <div class="core-world">SATYAM<br/>VERSE</div>
-  <a class="world-node n1" href="#motivation"><b>✦ 01</b>Motivation</a>
-  <a class="world-node n2" href="#videos"><b>▶ 02</b>Videos</a>
-  <a class="world-node n3" href="#creator"><b>◈ 03</b>Creator</a>
-  <a class="world-node n4" href="#about"><b>◎ 04</b>About</a>
- </div><div class="universe-foot">SELECT A PORTAL TO EXPLORE</div>
-</section>
-
-<section class="section" id="motivation"><h2>Daily Motivation</h2><div class="cards"><article class="card"><h3>अपने आप पर भरोसा</h3><p>दूसरों की राय से नहीं, अपने कर्म और मेहनत से अपनी पहचान बनाओ।</p></article><article class="card"><h3>लगातार आगे बढ़ो</h3><p>छोटे-छोटे कदम भी आपको बड़े लक्ष्य के करीब ले जाते हैं।</p></article><article class="card"><h3>हार मत मानो</h3><p>गलतियों से सीखो, फिर कोशिश करो और बेहतर बनते जाओ।</p></article></div></section>
-<section class="section"><h2>Quote of the Day</h2><div class="quote quote-live"><p id="daily-quote">“सपने देखने से नहीं, उन्हें पूरा करने की मेहनत से जिंदगी बदलती है।”</p></div></section>
-<section class="section" id="creator"><h2>Creator Profile</h2><div class="card profile-card"><div class="avatar">MS</div><h3>MOTIVATOR SATYAM</h3><p>Motivation • Positive Thinking • Self Improvement</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">Explore YouTube ↗</a></div></section>
-<section class="section" id="videos"><h2>Motivational Videos</h2><div class="card"><p>Powerful motivational videos और नई प्रेरणादायक कहानियों के लिए हमारे YouTube चैनल से जुड़ें।</p><a class="btn" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">Subscribe on YouTube ↗</a></div></section>
-<section class="section"><h2>Success & Self Improvement</h2><div class="cards"><article class="card"><h3>सकारात्मक सोच</h3><p>मुश्किल समय में भी समाधान ढूँढने की आदत बनाएं।</p></article><article class="card"><h3>अनुशासन</h3><p>रोज़ थोड़ा बेहतर बनने की कोशिश करें।</p></article><article class="card"><h3>प्रेरणादायक कहानियाँ</h3><p>दूसरों के अनुभवों से सीखें और अपने लक्ष्य पर ध्यान रखें।</p></article></div></section>
-<section class="section" id="about"><h2>About Motivator Satyam</h2><p>Motivator Satyam का उद्देश्य है आपको प्रेरित करना, सकारात्मक सोच को बढ़ावा देना और अपने लक्ष्य की दिशा में आगे बढ़ने के लिए उत्साहित करना।</p></section>
-</main>
-<footer>© 2027 Motivator Satyam • बदलो सोच, बदलो जिंदगी।</footer>
-<button id="topBtn" aria-label="Back to top" title="Back to top">↑</button>
-<div class="pointer-glow" id="pointer-glow"></div>
+<div class="topline"></div>
+<header><a class="brand" href="#home">✦ MOTIVATOR <i>SATYAM</i></a><nav><a href="#missions">Missions</a><a href="#focus">Focus lab</a><a href="#creator">Creator</a></nav><a class="nav-cta" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">WATCH CHANNEL ↗</a></header>
+<section class="hero" id="home"><div class="hero-content"><div class="micro">YOUR MIND. YOUR MOVE. YOUR MOMENT.</div><h1>DON'T WAIT.<span>LEVEL UP.</span></h1><p>This is not another motivation page. This is your reminder to stop waiting for the perfect moment and make the next move count.</p><div class="hero-actions"><a class="primary" href="#missions">Choose your mission ↘</a><a class="secondary" href="#focus">Enter focus lab</a></div></div><div class="hero-meta"><span>INDEPENDENT MINDSET / <b>001</b></span><span>SCROLL TO EXPLORE ↓</span></div></section>
+<div class="ticker"><span>DISCIPLINE <strong>✳</strong> COURAGE <strong>✳</strong> CONSISTENCY <strong>✳</strong> SELF BELIEF <strong>✳</strong> KEEP MOVING <strong>✳</strong> DISCIPLINE <strong>✳</strong> COURAGE <strong>✳</strong> CONSISTENCY <strong>✳</strong></span></div>
+<section class="wrap reveal" id="missions"><div class="section-label">01 / SELECT YOUR PATH</div><h2 class="section-title">Every next level<br>starts with <em>one choice.</em></h2><div class="mission-grid">
+<button class="mission" data-mission="focus"><span class="num">MISSION 01</span><span class="arrow">↗</span><h3>FOCUS</h3><p>Cut the noise. Give one important thing your full attention.</p></button>
+<button class="mission" data-mission="discipline"><span class="num">MISSION 02</span><span class="arrow">↗</span><h3>DISCIPLINE</h3><p>Build a routine you can return to, even on difficult days.</p></button>
+<button class="mission" data-mission="courage"><span class="num">MISSION 03</span><span class="arrow">↗</span><h3>COURAGE</h3><p>Take the first step before you feel completely ready.</p></button>
+</div><div class="mission-result" id="mission-result" aria-live="polite"><h3 id="mission-title">MISSION ACCEPTED</h3><p id="mission-text"></p><small id="mission-step"></small></div></section>
+<section class="lab reveal" id="focus"><div class="lab-inner"><div><div class="section-label">02 / THE FOCUS LAB</div><h2>Make space.<br><span>Do the work.</span></h2><p>A small focus session can help you get started. Pick one task, put distractions aside and give yourself 5 minutes. This timer runs right here in your browser.</p><div class="section-label">NO PRESSURE. JUST START.</div></div><div class="timer-box"><div class="timer-label">FOCUS SESSION / 05 MIN</div><div class="timer" id="timer">05:00</div><div class="timer-status" id="timer-status">READY WHEN YOU ARE</div><div class="timer-controls"><button id="start">START</button><button id="pause">PAUSE</button><button id="reset">RESET</button></div></div></div></section>
+<section class="quote-zone reveal"><div class="section-label">03 / A NOTE TO YOUR FUTURE SELF</div><blockquote>“You don't need to see the whole staircase. <span>Take the next step.</span>”</blockquote><small>ONE STEP CAN CHANGE YOUR DIRECTION.</small></section>
+<section class="wrap reveal" id="creator"><div class="section-label">04 / THE CREATOR</div><h2 class="section-title">Built on a <em>mindset.</em></h2><div class="creator"><div class="monogram">MS</div><div><h3>MOTIVATOR SATYAM</h3><p>Motivation • Positive Thinking • Self Improvement<br>A place for ideas that encourage you to keep learning, building and moving forward.</p><a href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">EXPLORE THE YOUTUBE CHANNEL ↗</a></div></div></section>
+<footer><span>© 2027 MOTIVATOR SATYAM</span><span>MADE TO MOVE YOU <b>✳</b></span><a href="#home">BACK TO TOP ↑</a></footer>
+<button id="top" aria-label="Back to top">↑</button>
 <script>
-(()=> {
-
- const glow=document.getElementById('pointer-glow');
- const art=document.getElementById('scene-art');
- const cubeSpace=document.getElementById('cube-space');
- if(glow&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){window.addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px';},{passive:true});}
- if(art&&cubeSpace&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){
-  art.addEventListener('pointermove',e=>{const r=art.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5;const y=(e.clientY-r.top)/r.height-.5;cubeSpace.style.transform='rotateY('+(x*24)+'deg) rotateX('+(-y*20)+'deg)';});
-  art.addEventListener('pointerleave',()=>cubeSpace.style.transform='');
- }
- 
- const loader=document.getElementById('site-loader');
- const hideLoader=()=>loader&&loader.classList.add('hide');
- window.addEventListener('load',()=>setTimeout(hideLoader,450));
- setTimeout(hideLoader,1800);
- const clock=document.getElementById('live-clock');
- const tick=()=>{if(clock)clock.textContent=new Date().toLocaleTimeString('en-IN',{hour12:true});};tick();setInterval(tick,1000);
- const quotes=['“सपने देखने से नहीं, उन्हें पूरा करने की मेहनत से जिंदगी बदलती है।”','“हर दिन खुद का बेहतर रूप बनने का एक नया मौका है।”','“छोटी शुरुआत से भी बड़ी मंज़िल तक पहुँचा जा सकता है।”','“मेहनत जारी रखो, तुम्हारी कोशिश मायने रखती है।”'];
- const quote=document.getElementById('daily-quote');if(quote){const day=Math.floor(Date.now()/86400000);quote.textContent=quotes[day%quotes.length];}
- const topBtn=document.getElementById('topBtn');if(topBtn){window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>350),{passive:true});topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));}
-
-
- // Cinematic navigation, scroll reveal and progress indicator
- const meter=document.getElementById('scroll-meter');
- const updateMeter=()=>{if(!meter)return;const max=document.documentElement.scrollHeight-innerHeight;meter.style.width=(max>0?scrollY/max*100:0)+'%';};
- addEventListener('scroll',updateMeter,{passive:true});updateMeter();
- const revealTargets=document.querySelectorAll('main .section');
- if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in-view');observer.unobserve(entry.target);}}),{threshold:.12});
-  revealTargets.forEach(el=>observer.observe(el));
- }else{revealTargets.forEach(el=>el.classList.add('in-view'));}
- const flash=document.getElementById('portal-flash');
- document.querySelectorAll('.world-node').forEach(link=>link.addEventListener('click',()=>{if(flash){flash.classList.add('active');setTimeout(()=>flash.classList.remove('active'),420);}}));
- 
- const canvas=document.getElementById('particle-bg');
- const ctx=canvas.getContext('2d');
- if(!ctx)return;
- const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- let w=0,h=0,particles=[],raf=0;
- const makeParticles=()=>Array.from({length:Math.min(85,Math.max(35,Math.floor(w*h/16000)))},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.34,vy:(Math.random()-.5)*.34,r:Math.random()*1.8+.6}));
- const resize=()=>{const dpr=Math.min(window.devicePixelRatio||1,2);w=window.innerWidth;h=window.innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);particles=makeParticles();draw(false)};
- const draw=(move=true)=>{
-  ctx.clearRect(0,0,w,h);
-  for(let i=0;i<particles.length;i++){
-   const p=particles[i];
-   if(move&&!reduced){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1}
-   ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(67,174,255,.72)';ctx.fill();
-   for(let j=i+1;j<particles.length;j++){const q=particles[j],dx=p.x-q.x,dy=p.y-q.y,dist=Math.hypot(dx,dy);if(dist<125){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle='rgba(35,139,255,'+(1-dist/125)*.17+')';ctx.lineWidth=.7;ctx.stroke()}}
-  }
-  if(move&&!reduced)raf=requestAnimationFrame(()=>draw(true));
- };
- resize();
- if(!reduced)raf=requestAnimationFrame(()=>draw(true));
- window.addEventListener('resize',resize,{passive:true});
- document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf)}else if(!reduced){cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>draw(true))}});
+(()=>{const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const missions={focus:{title:'FOCUS MODE ACTIVATED',text:'Choose one task. Close the extra tabs. Give it your attention until the first small part is done.',step:'YOUR NEXT MOVE: START ONE TASK FOR FIVE MINUTES.'},discipline:{title:'DISCIPLINE MODE ACTIVATED',text:'Make the goal smaller, make the routine realistic, and return to it consistently.',step:'YOUR NEXT MOVE: PICK ONE SMALL DAILY HABIT.'},courage:{title:'COURAGE MODE ACTIVATED',text:'You can begin while still learning. Progress often starts with an imperfect first attempt.',step:'YOUR NEXT MOVE: TAKE THE FIRST PRACTICAL STEP.'}};
+document.querySelectorAll('[data-mission]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-mission]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const m=missions[btn.dataset.mission];document.getElementById('mission-title').textContent=m.title;document.getElementById('mission-text').textContent=m.text;document.getElementById('mission-step').textContent=m.step;const result=document.getElementById('mission-result');result.classList.remove('show');void result.offsetWidth;result.classList.add('show');}));
+let remaining=300,interval=null;const display=document.getElementById('timer'),status=document.getElementById('timer-status');function render(){display.textContent=String(Math.floor(remaining/60)).padStart(2,'0')+':'+String(remaining%60).padStart(2,'0')}function stop(){clearInterval(interval);interval=null}
+document.getElementById('start').addEventListener('click',()=>{if(interval)return;if(remaining===0)remaining=300;status.textContent='FOCUS SESSION IN PROGRESS';interval=setInterval(()=>{remaining--;render();if(remaining<=0){stop();status.textContent='SESSION COMPLETE — NICE WORK';}},1000)});
+document.getElementById('pause').addEventListener('click',()=>{if(interval){stop();status.textContent='PAUSED — RESUME WHEN READY'}});document.getElementById('reset').addEventListener('click',()=>{stop();remaining=300;render();status.textContent='READY WHEN YOU ARE'});
+const top=document.getElementById('top');addEventListener('scroll',()=>top.classList.toggle('show',scrollY>500),{passive:true});top.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+if('IntersectionObserver'in window&&!reduced){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el))}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));
 })();
 </script>
-</body>
-</html>
+</body></html>
