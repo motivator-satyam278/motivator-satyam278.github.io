@@ -37,29 +37,11 @@ footer{border-top:1px solid var(--line);padding:28px 6%;display:flex;justify-con
 @media(max-width:760px){header{height:65px;padding:0 5%}nav{gap:12px}nav a{font-size:9px;letter-spacing:1px}.nav-cta{display:none}.hero{min-height:650px;padding:90px 7% 80px;align-items:flex-start}.hero:before{width:360px;height:360px;right:-160px;top:210px}.hero:after{width:220px;height:220px;right:-45px;top:280px;opacity:.75}.hero h1{letter-spacing:-4px;font-size:clamp(52px,14vw,85px)}.hero-meta{left:7%;right:7%;font-size:8px}.mission-grid{grid-template-columns:1fr}.mission{min-height:190px}.mission h3{margin-top:24px}.lab-inner{grid-template-columns:1fr;gap:28px;padding:65px 6%}.creator{grid-template-columns:1fr;text-align:center}.monogram{margin:auto}footer{flex-direction:column;text-align:center}.wrap{padding:70px 6%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 
-.ai-section{background:radial-gradient(circle at 85% 35%,rgba(215,255,67,.07),transparent 32%),#080a0f;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.ai-inner{max-width:1160px;margin:auto;padding:85px 6%;display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:center}
-.ai-copy h2{font-size:clamp(36px,5vw,60px);line-height:.98;letter-spacing:-2px;margin:16px 0}.ai-copy h2 span{color:var(--lime)}
-.ai-copy p{color:#9da2ae;font-size:14px;line-height:1.85}.ai-note{font:10px monospace;letter-spacing:1px;color:#7f8791;line-height:1.8;margin-top:22px}
-.chat-panel{border:1px solid rgba(215,255,67,.28);background:#0c1010;box-shadow:0 20px 70px #0008}
-.chat-head{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
-.chat-brand{font-size:12px;font-weight:900;letter-spacing:2px}.chat-brand span{color:var(--lime)}
-.chat-state{font:9px monospace;color:#a7b78a;letter-spacing:1px}
-.chat-messages{height:310px;overflow:auto;padding:20px;display:flex;flex-direction:column;gap:12px}
-.chat-msg{max-width:88%;padding:12px 14px;font-size:13px;line-height:1.7;white-space:pre-wrap;border:1px solid var(--line);color:#e7e9e2}
-.chat-msg.bot{align-self:flex-start;background:#151a13;border-color:#303b21}.chat-msg.user{align-self:flex-end;background:#d7ff43;color:#111;border-color:#d7ff43}
-.chat-compose{padding:14px;border-top:1px solid var(--line);display:flex;gap:9px}
-.chat-compose textarea{flex:1;min-width:0;resize:vertical;min-height:48px;max-height:120px;background:#080b0d;color:#f5f5f0;border:1px solid #343c2b;padding:13px;font:13px Arial;outline:none}
-.chat-compose textarea:focus{border-color:var(--lime)}.chat-compose button{width:52px;border:0;background:var(--lime);color:#111;font-size:20px;font-weight:bold;cursor:pointer}
-.chat-compose button:disabled{opacity:.45;cursor:not-allowed}
-.chat-foot{padding:0 16px 14px;color:#727b70;font:9px/1.7 monospace;letter-spacing:.5px}
-@media(max-width:760px){.ai-inner{grid-template-columns:1fr;gap:25px;padding:65px 6%}.chat-messages{height:280px}}
-
 </style>
 </head>
 <body>
 <div class="topline"></div>
-<header><a class="brand" href="#home">✦ MOTIVATOR <i>SATYAM</i></a><nav><a href="#missions">Missions</a><a href="#ai">AI</a><a href="#focus">Focus lab</a><a href="#creator">Creator</a></nav><a class="nav-cta" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">WATCH CHANNEL ↗</a></header>
+<header><a class="brand" href="#home">✦ MOTIVATOR <i>SATYAM</i></a><nav><a href="#missions">Missions</a><a href="#focus">Focus lab</a><a href="#creator">Creator</a></nav><a class="nav-cta" href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">WATCH CHANNEL ↗</a></header>
 <section class="hero" id="home"><div class="hero-content"><div class="micro">YOUR MIND. YOUR MOVE. YOUR MOMENT.</div><h1>DON'T WAIT.<span>LEVEL UP.</span></h1><p>This is not another motivation page. This is your reminder to stop waiting for the perfect moment and make the next move count.</p><div class="hero-actions"><a class="primary" href="#missions">Choose your mission ↘</a><a class="secondary" href="#focus">Enter focus lab</a></div></div><div class="hero-meta"><span>INDEPENDENT MINDSET / <b>001</b></span><span>SCROLL TO EXPLORE ↓</span></div></section>
 <div class="ticker"><span>DISCIPLINE <strong>✳</strong> COURAGE <strong>✳</strong> CONSISTENCY <strong>✳</strong> SELF BELIEF <strong>✳</strong> KEEP MOVING <strong>✳</strong> DISCIPLINE <strong>✳</strong> COURAGE <strong>✳</strong> CONSISTENCY <strong>✳</strong></span></div>
 <section class="wrap reveal" id="missions"><div class="section-label">01 / SELECT YOUR PATH</div><h2 class="section-title">Every next level<br>starts with <em>one choice.</em></h2><div class="mission-grid">
@@ -69,35 +51,12 @@ footer{border-top:1px solid var(--line);padding:28px 6%;display:flex;justify-con
 </div><div class="mission-result" id="mission-result" aria-live="polite"><h3 id="mission-title">MISSION ACCEPTED</h3><p id="mission-text"></p><small id="mission-step"></small></div></section>
 <section class="lab reveal" id="focus"><div class="lab-inner"><div><div class="section-label">02 / THE FOCUS LAB</div><h2>Make space.<br><span>Do the work.</span></h2><p>A small focus session can help you get started. Pick one task, put distractions aside and give yourself 5 minutes. This timer runs right here in your browser.</p><div class="section-label">NO PRESSURE. JUST START.</div></div><div class="timer-box"><div class="timer-label">FOCUS SESSION / 05 MIN</div><div class="timer" id="timer">05:00</div><div class="timer-status" id="timer-status">READY WHEN YOU ARE</div><div class="timer-controls"><button id="start">START</button><button id="pause">PAUSE</button><button id="reset">RESET</button></div></div></div></section>
 
-<section class="ai-section reveal" id="ai">
- <div class="ai-inner">
-  <div class="ai-copy"><div class="section-label">03 / YOUR PERSONAL PROBLEM-SOLVING SPACE</div><h2>MEET<br><span>MOTIVATOR AI.</span></h2><p>Tell the AI what is on your mind. Get clear, practical next steps for study, goals, confidence, planning and everyday challenges.</p><div class="ai-note">PRIVATE BY DESIGN · NO PUBLIC CHAT HISTORY<br>DON'T SHARE PASSWORDS, OTPs OR PRIVATE DETAILS.</div></div>
-  <div class="chat-panel">
-   <div class="chat-head"><div class="chat-brand">✦ <span>MOTIVATOR</span> AI</div><div class="chat-state" id="ai-state">● SETUP REQUIRED</div></div>
-   <div class="chat-messages" id="chat-messages" aria-live="polite"><div class="chat-msg bot">Hey! 👋 I'm Motivator AI. Tell me what you're working through, and I'll help you think of a practical next step.</div></div>
-   <form class="chat-compose" id="ai-form"><textarea id="ai-input" maxlength="1200" placeholder="Write your problem here..." aria-label="Write your problem" required></textarea><button id="ai-send" type="submit" aria-label="Send message">↑</button></form>
-   <div class="chat-foot">AI CAN MAKE MISTAKES. FOR SERIOUS HEALTH, SAFETY OR EMERGENCY ISSUES, TALK TO A TRUSTED ADULT OR QUALIFIED PROFESSIONAL. AVOID SHARING IDENTIFYING OR SENSITIVE INFORMATION.</div>
-  </div>
- </div>
-</section>
-
 <section class="quote-zone reveal"><div class="section-label">04 / A NOTE TO YOUR FUTURE SELF</div><blockquote>“You don't need to see the whole staircase. <span>Take the next step.</span>”</blockquote><small>ONE STEP CAN CHANGE YOUR DIRECTION.</small></section>
 <section class="wrap reveal" id="creator"><div class="section-label">05 / THE CREATOR</div><h2 class="section-title">Built on a <em>mindset.</em></h2><div class="creator"><div class="monogram">MS</div><div><h3>MOTIVATOR SATYAM</h3><p>Motivation • Positive Thinking • Self Improvement<br>A place for ideas that encourage you to keep learning, building and moving forward.</p><a href="https://youtube.com/@motivatorsatyam" target="_blank" rel="noopener">EXPLORE THE YOUTUBE CHANNEL ↗</a></div></div></section>
 <footer><span>© 2027 MOTIVATOR SATYAM</span><span>MADE TO MOVE YOU <b>✳</b></span><a href="#home">BACK TO TOP ↑</a></footer>
 <button id="top" aria-label="Back to top">↑</button>
 <script>
 (()=>{const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-const chatForm=document.getElementById('ai-form'),chatInput=document.getElementById('ai-input'),chatList=document.getElementById('chat-messages'),chatSend=document.getElementById('ai-send'),chatState=document.getElementById('ai-state');
-const AI_ENDPOINT='https://YOUR-WORKER-NAME.workers.dev';
-function addChat(text,who){const el=document.createElement('div');el.className='chat-msg '+who;el.textContent=text;chatList.appendChild(el);chatList.scrollTop=chatList.scrollHeight;return el}
-chatForm.addEventListener('submit',async e=>{e.preventDefault();const message=chatInput.value.trim();if(!message)return;if(message.length>1200)return;
- if(AI_ENDPOINT.includes('YOUR-WORKER-NAME')){chatState.textContent='● BACKEND NOT CONNECTED';addChat('The chat design is ready, but the secure AI server still needs to be connected. Your message has not been sent or stored.','bot');return}
- addChat(message,'user');chatInput.value='';chatSend.disabled=true;chatState.textContent='● THINKING…';const pending=addChat('Thinking through this…','bot');
- try{const response=await fetch(AI_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message})});const data=await response.json();if(!response.ok)throw new Error(data.error||'The AI could not respond right now.');pending.textContent=data.reply||'I could not create a reply. Please try again.';chatState.textContent='● READY'}
- catch(err){pending.textContent=err.message||'Connection issue. Please try again later.';chatState.textContent='● CONNECTION ISSUE'}
- finally{chatSend.disabled=false;chatInput.focus();chatList.scrollTop=chatList.scrollHeight}
-});
 
 const missions={focus:{title:'FOCUS MODE ACTIVATED',text:'Choose one task. Close the extra tabs. Give it your attention until the first small part is done.',step:'YOUR NEXT MOVE: START ONE TASK FOR FIVE MINUTES.'},discipline:{title:'DISCIPLINE MODE ACTIVATED',text:'Make the goal smaller, make the routine realistic, and return to it consistently.',step:'YOUR NEXT MOVE: PICK ONE SMALL DAILY HABIT.'},courage:{title:'COURAGE MODE ACTIVATED',text:'You can begin while still learning. Progress often starts with an imperfect first attempt.',step:'YOUR NEXT MOVE: TAKE THE FIRST PRACTICAL STEP.'}};
 document.querySelectorAll('[data-mission]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-mission]').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const m=missions[btn.dataset.mission];document.getElementById('mission-title').textContent=m.title;document.getElementById('mission-text').textContent=m.text;document.getElementById('mission-step').textContent=m.step;const result=document.getElementById('mission-result');result.classList.remove('show');void result.offsetWidth;result.classList.add('show');}));
